@@ -1,0 +1,17 @@
+[
+  {
+    "role": "ROLE_OPERATOR",
+    "canCreateAccount": true,
+    "canCloseAccount": false
+  },
+  {
+    "role": "ROLE_VIEWER",
+    "canCreateAccount": false,
+    "canCloseAccount": false
+  },
+  {
+    "role": "ROLE_ADMIN",
+    "canCreateAccount": true,
+    "canCloseAccount": true
+  }
+]

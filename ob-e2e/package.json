@@ -1,0 +1,25 @@
+{
+  "name": "ob-e2e",
+  "version": "1.0.0",
+  "description": "OpenBank Playwright + TypeScript UI Automation Framework",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:auth": "playwright test tests/web/auth.spec.ts",
+    "test:report": "playwright show-report reports"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.6.0",
+    "@playwright/test": "^1.51.1",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
